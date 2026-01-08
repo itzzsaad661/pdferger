@@ -3,7 +3,7 @@ publish = "."
 
 [[redirects]]
 from = "/merge"
-to = "https://YOUR_BACKEND_HOST/merge"
+to = "https://pdfmergerbysaad.onrender.com/merge"
 status = 200
 force = true
 
