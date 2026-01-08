@@ -1,0 +1,14 @@
+[build]
+publish = "."
+
+[[redirects]]
+from = "/merge"
+to = "https://YOUR_BACKEND_HOST/merge"
+status = 200
+force = true
+
+[[headers]]
+for = "/static/*"
+
+[headers.values]
+Cache-Control = "public, max-age=31536000"

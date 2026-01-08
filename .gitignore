@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Logs and caches
+*.log
+.cache/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Netlify
+.netlify/
+
+# Env files
+.env

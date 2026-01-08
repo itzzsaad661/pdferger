@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Merge PDFs</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Merge PDFs</h1>
+    <form id="merge-form">
+      <input id="file-input" type="file" accept="application/pdf" multiple>
+      <div id="file-list"></div>
+      <button id="merge-btn" type="submit">Merge PDFs</button>
+    </form>
+    <div id="status"></div>
+    <a id="download-link" class="download" href="#" download="merged.pdf" style="display:none">Download Merged PDF</a>
+  </div>
+  <script src="/static/js/main.js"></script>
+</body>
+</html>
